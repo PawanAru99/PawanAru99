@@ -1,5 +1,5 @@
 # 💫 About Me:
-👩🏻‍💻 Aspiring Full Stack Software Developer/Backend Developer<br>💼 I’m currently looking for Software Developer Role.<br>🌱 I’m currently learning Java, Spring Boot, Reactjs, MySQL ,etc.
+👩🏻‍💻 Aspiring Full Stack Software Developer/Backend Developer<br>💼 I’m currently looking for Software Developer Role.<br>🌱 I’m currently learning Java, Spring Boot, Reactjs, MySQL, C# ,etc.
 
 
 ## 🌐 Socials:
